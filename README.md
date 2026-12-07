@@ -1,56 +1,69 @@
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Devansh Mishra — Java Full-Stack and AI Developer. Build, debug, contribute." />
+  <img src="./assets/terminal.svg" width="100%" alt="dev0nsh — Devansh Mishra. Java full-stack and AI developer. Read the source. Trace the bug. Ship the fix." />
 </p>
 
-<p align="center"><strong>Curious about how things work. Even more curious about making them better.</strong></p>
-<p align="center"><a href="https://github.com/devanshmishra865?tab=repositories">Explore the code</a> · <a href="https://github.com/devanshmishra865?tab=stars">Things that caught my attention</a></p>
-<p align="center"><a href="mailto:devanshmishra865@gmail.com">Gmail</a> · <a href="https://www.linkedin.com/in/devansh-mishra-15b466318/">LinkedIn</a></p>
+<p align="center"><strong>Curiosity is the runtime. Code is the experiment.</strong></p>
+<p align="center">
+  <a href="https://github.com/dev0nsh?tab=repositories">[ repositories ]</a> ·
+  <a href="https://github.com/dev0nsh?tab=stars">[ rabbit holes ]</a> ·
+  <a href="mailto:devanshmishra865@gmail.com">[ email ]</a> ·
+  <a href="https://www.linkedin.com/in/devansh-mishra-15b466318/">[ LinkedIn ]</a>
+</p>
 
-## `whoami`
+## `01 / whoami`
 
-I'm **Devansh**, a Java full-stack and AI developer drawn to backend systems, useful interfaces, and agents that do more than just chat.
+I'm **Devansh Mishra**, a **Java full-stack & AI developer**. I like following a request through the entire system: the interface, the API, the database, and the weird edge case nobody expected.
 
-I want to contribute to **open source**: understand the code, ask better questions, and turn small fixes into something useful. Java, Spring Boot, React, and Python are the areas I'm focusing on.
+My interests live somewhere between **Spring Boot backends**, **useful interfaces**, and **AI agents that can work with tools**. Open source is where I read unfamiliar code, ask better questions, and turn what I learn into small, useful contributions.
 
-## `/dev/interests`
+```yaml
+handle: dev0nsh
+core: [Java, Spring Boot, React, SQL]
+exploring: [Python, AI agents, MCP, backend architecture]
+approach: reproduce → understand → change → test → contribute
+side_quest: understand why it works, not just make it work
+```
 
-`Java` `Spring Boot` `React` `Python` `AI agents` `Open source`
+## `02 / projects worth opening`
 
-- **Systems:** following a request from the UI to the backend and back.
-- **AI:** exploring how models, tools, and agent workflows fit together.
-- **Open source:** finding projects where I can learn the codebase and contribute thoughtfully.
-
-## `ls projects/`
-
-| Project | What's inside |
+| Project | Inside the repository |
 | :--- | :--- |
-| [Real-Time Chat](https://github.com/devanshmishra865/realTimeChat) | Java + Spring Boot chat with WebSocket/STOMP messaging, MySQL message storage, and a responsive Thymeleaf interface. |
-| [University Club Management System](https://github.com/devanshmishra865/university-club-management-system) | A planned Spring Boot + React application for clubs, events, registrations, and attendance. **Planning stage.** |
-| [Agentic Chatbot](https://github.com/devanshmishra865/Agentic-Chatbot) | A fork exploring LangGraph, Groq, Streamlit, and web-assisted conversations. |
-| [DeleteMe Agent](https://github.com/devanshmishra865/DeleteMe-Agent--DPDPA-Data-Eraser) | A fork exploring Python multi-agent workflows and MCP for data-erasure requests. |
+| **[Real-Time Chat](https://github.com/dev0nsh/realTimeChat)** | Spring Boot, WebSocket/STOMP messaging, MySQL chat history, and a Thymeleaf interface. |
+| **[ClubBook](https://github.com/dev0nsh/ClubBook)** | A fork for contributing to a university club and room-booking application. |
+| **[Agentic Chatbot](https://github.com/dev0nsh/Agentic-Chatbot)** | A fork exploring LangGraph, Groq, Streamlit, and web-assisted conversations. |
+| **[DeleteMe Agent](https://github.com/dev0nsh/DeleteMe-Agent--DPDPA-Data-Eraser)** | A fork exploring Python agent workflows and MCP for data-erasure requests. |
 
-## `git checkout -b contribute`
+## `03 / upstream > ego`
 
-I'm interested in **Java/Spring Boot projects, developer tools, and AI applications**. Small bug fixes, clearer docs, and well-scoped features are where I'd like to start.
+Small fixes count. Clear documentation counts. Understanding the code before changing it counts.
 
-Have a project in that space? I'd enjoy talking code and finding a useful way to help.
+- **Oncebox · [merged #48](https://github.com/dmitriy-iliyov/oncebox/pull/48):** aligned example dependency badges with the configured versions.
+- **Oncebox · [merged #50](https://github.com/dmitriy-iliyov/oncebox/pull/50):** documented all 15 published host ports and their Docker Compose profiles.
+- **[Follow my pull requests](https://github.com/pulls?q=is%3Apr+author%3Adev0nsh):** the work, the review, and what happened next.
+
+I'm especially interested in **Java/Spring Boot, developer tools, and practical AI applications**. Have an interesting bug or a codebase worth exploring? Let's talk code.
+
+<p align="center">
+  <img src="./assets/debug-loop.svg" width="100%" alt="Animated pixel-art debugging lab: read, build, debug, repeat. Decorative animation, not contribution statistics." />
+</p>
 
 <details>
-<summary><strong>🧪 Open the developer console</strong></summary>
+<summary><strong>⌘ Open the hidden terminal</strong></summary>
 
 ```java
-// The loop I'd like to keep running.
 while (curious) {
-    readTheCode();
-    askBetterQuestions();
-    buildSomethingUseful();
-    shareWhatILearn();
+    var mystery = readTheSource();
+    var insight = reproduceTheBug(mystery);
+    var patch = makeTheSmallestUsefulChange(insight);
+    test(patch);
+    contribute(patch);
 }
 ```
 
-<sub>Still investigating why the bug disappears when the debugger is attached.</sub>
+**Current unsolved mystery:** why adding a log statement changes the bug.
+
+**Preferred superpower:** a reproducible example.
 
 </details>
 
----
-<p align="center"><code>learn → build → debug → share → repeat</code></p>
+<p align="center"><sub>No magic. Just curiosity, a debugger, and one more commit.</sub></p>
